@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFO</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/e44c022905.js" crossorigin="anonymous"></script>
+    <script src="js/js/navigation.js" defer></script>
+</head>
+
+<body>
+ <header>
+
+        <img class="logo" src="img/logo.bw.png" alt="Logo fra forsiden">
+
+        <nav>
+
+            <ul>
+                    <li><a href="index.html">Hjem</a></li>
+                    <li><a href="info.html">Info</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+          
+        </nav>
+
+        <button id="bars">
+            <i class="fa-solid fa-bars" style="color: #f0e6d7;"></i>
+        </button>
+
+    </header>    
+
+    <address>
+        <p>Skovvænget 1</p>
+        <p>2222 Havneby</p>
+        <p>Telefon: <a href="tlf">+45 00 00 00 00</a></p>
+        <p>E-mail: <a href="mail">konktakt@os.dk</a></p>
+    </address>
+    
+    <main class="kontaktform">
+
+        <h1>Kontakt os</h1>
+        <p class="kontakt-tekst">Har du spørgsmål eller supplerende info, er du altid velkommen til at kontakte os ved at udfylde formularen herunder</p>
+
+        <form>
+            <label class="visually-hidden" for="navn">Navn</label>
+            <input id="navn" type="text" autocomplete placeholder="Navn"> 
+
+            <label class="visually-hidden" for="tel">Telefonnummer</label>
+            <input id="tel" type="telefonnummer" autocomplete placeholder="Telefonnummer"> 
+
+            <label class="visually-hidden" for="mail">E-mail</label>
+            <input id="mail" type="mail" autocomplete placeholder="E-mail"> 
+
+            <label class="visually-hidden" for="postnummer">Postnummer</label>
+            <input id="postnummer" type="text" autocomplete placeholder="Postnummer"> 
+
+            <label for="besked">Besked</label>
+            <textarea id="besked" cols="30" rows="10"></textarea>
+
+            <fieldset>
+                <legend>Må vi ringe dig op?</legend>
+                <input id="ja" type="radio" name="kontakt">
+                <label for="ja">Ja</label>
+
+                <input id="nej" type="radio" name="kontakt">
+                <label for="nej">Nej</label>
+            </fieldset>
+
+            <input type="submit" name="submit" value="Send besked">
+        </form>
+
+    </main>
+
+    <footer>
+
+    </footer>

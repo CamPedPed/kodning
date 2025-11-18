@@ -1,0 +1,298 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*
+ml blå #59769B
+navyblå #112846
+lys beige #F0E7D6
+*/
+
+header{
+    font-weight: bold;
+    background-color: #112846; 
+}
+
+main{
+    margin: 2em;
+}
+
+img{
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    border-radius: 1em;
+}
+
+.logo{
+    max-width: 100%;
+    max-height: 150px;
+    display: flex;
+    justify-content: flex-start;
+    padding: 1em;
+}
+
+header nav {
+    background-color: #F0E7D6;
+    height: 2em;
+    width: 100%;
+    border-style: double;
+    border-color: #112846;
+    border-width: 2px;
+}
+
+nav ul{
+    display: flex;
+    list-style-type: none;
+    justify-content: space-evenly;
+    padding-top: 0.2em;
+}
+
+nav li a{
+    color: #112846;
+    text-decoration: none;
+    font-size: 20px;
+    font-style: bold;
+}
+
+nav li a:hover{
+    background-color: #59769B;
+    color: #F0E7D6;
+    padding-left: 5px;
+    padding-right: 5px;
+    border-radius: 4%;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    font-size: clamp(1.5rem, 10vw, 3rem);
+    padding-bottom: 1em;
+    color: #112846;
+}
+
+h2{
+    display: flex;
+    justify-content: flex-start;
+    padding: 1em;
+    background-color: #112846;
+    color: #F0E7D6;
+    border-radius: 1em;
+}
+/*Forside-elementer*/
+p{
+    text-size-adjust: 28px;
+    padding: 0.5em;
+    background-color: #F0E7D6;
+}
+
+main section{
+    background-color: #F0E7D6;
+    justify-content: center;
+    padding: 4em;
+}
+
+.home-pic2{
+    background-color: #F0E7D6;
+    margin: 2em;
+}
+
+.home-pic3{
+    background-color: #F0E7D6;
+}
+
+/*Undersiden info*/
+
+.columns p{
+    border-style: double;
+    border-color: #112846;
+    padding: 2em;
+    margin-top: 2em;
+}
+
+article p{
+    padding-right: 4em;
+    padding-left: 4em;
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+
+.columns p a{
+    color: #59769B;
+    font-style: italic;
+    text-decoration: none;
+}
+/*Undersiden info slut*/
+
+
+/*Undersiden Kontakt/Om os*/
+
+address{
+    margin-top: 2em;
+    margin-bottom: 1em;
+    border-radius: 2em;
+}
+
+address p{
+    display: flex;
+    justify-content: center;
+    background-color: #59769B;
+    color: #F0E7D6;
+    width: 35%;
+    margin: 0 auto;
+    padding: 0.5em;
+    font-style: normal;
+}
+
+address a{
+    color: #112846;
+    text-decoration: none;
+    font-style: italic;
+    
+}
+
+/*Kontaktformular*/
+.kontaktform{
+    border-radius: 5px;
+    background-color: #f0e7d6;
+    padding: 1.3em;
+    width: 80%;
+    margin: 0 auto;
+    border-style: double;
+    border-color: #112846;
+}
+
+input[type=text], input[type=telefonnummer], input[type=mail], textarea{
+    width: 100%;
+    padding: 1em;
+    border: 1px solid #112846;
+    border-radius: 4px;
+    margin-top: 0.5em;
+    margin-bottom: 1em;
+}
+
+input[type=radio], input[type=submit]{
+    cursor: pointer;
+}
+
+fieldset{
+    border-color: #112846;
+    border-style: double;
+    margin-bottom: 0.8em;
+}
+
+input[type=submit]{
+    background-color: #112846;
+    color: #f0e7d6;
+    padding: 0.8em 1.5em;
+    border: none;
+    border-radius: 4px;
+    width: 100%;
+    font-size: 18px;
+}
+
+input[type=submit]:hover{
+    background-color: #59769B;
+}
+
+::placeholder{
+    color: #59769B;
+}
+
+.visually-hidden{
+    border: 0;
+    clip: rect(0 0 0);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+}
+
+
+/*Footer*/
+footer{
+    background-color: #112846;
+    color: #F0E7D6;
+    padding: 1em;
+    border-style: double;
+    border-color: #F0E7D6;
+}
+
+.p-footer{
+    background-color: #112846;
+    text-size-adjust: 20px;
+
+}
+
+footer a{
+    list-style-type: none;
+    text-decoration: none;
+    color: #59769B;
+    font-style: italic;
+}
+
+.footer-genveje li{
+    list-style-type: none;
+    margin: 0.5em;
+}
+
+/*Footer slut*/
+
+/*Media quaries*/
+@media screen and (min-width: 769px){
+    #bars{
+        display: none;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    footer{
+    columns: 3;
+    column-gap: 10%;
+    }
+
+    .columns{
+    columns: 2;
+    background-color: #F0E7D6;
+    color: #112846;
+    column-gap: 5%;
+    padding-left: 4em;
+    padding-right: 4em;
+}
+} 
+
+
+/*mobil*/
+@media screen and (max-width: 768px) {
+    header nav{
+        display: none;
+    }
+    header{
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .show{
+        display: block;
+        position: absolute;
+        left: 0;
+        top: 100px;
+        background-color: #F0E7D6;
+        width: 50%;
+    }
+
+    button#bars{
+        background-color: transparent; /*så fjerner vi det hvide i knappen*/
+        border: none;
+    }
+    
+}
+
+
